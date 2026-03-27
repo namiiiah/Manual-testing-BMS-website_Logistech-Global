@@ -36,5 +36,7 @@
 - Performed 2 regression testing cycles
 
 ## 🚀 Outcome
-- Improved system stability before release
-- Ensured core features function correctly after updates
+- Designed and executed test cases
+- Improving coverage for the BMS web application
+- Executed 530+ test cases and reported 50+ defects in Jira during regression testing
+- Performed 2 regression testing cycles before release
